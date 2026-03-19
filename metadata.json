@@ -1,0 +1,5 @@
+{
+  "name": "Pulse Health Tracker",
+  "description": "A modern running and activity tracker with real-time distance, speed, and time metrics.",
+  "requestFramePermissions": ["geolocation"]
+}
